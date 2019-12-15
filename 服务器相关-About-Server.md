@@ -1,0 +1,3 @@
+- 欲创建超多生物群系地形地图，请将server.properties文件中level-type条目值更改为BIOMESOP Change level-type's value in sever.properties to generate a world for Biomes'O plenty
+- 关于组队游戏/共享进度和阶段 请参阅 [这个条目](https://github.com/dong031001/EnigTech2/wiki/%E5%B8%B8%E7%94%A8%E6%8C%87%E4%BB%A4) In order to share advancements and stages, click the blue link on the left.
+- 如果玩家没能自动解锁阶段一，可以使用泥土制作蒙昧之土右键解锁 If Stage One isn't automatically given, players may craft with a piece of dirt to unlock Stage One.

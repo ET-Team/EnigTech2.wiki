@@ -1,5 +1,5 @@
-Welcome to the EnigTech2 wiki!
+Welcome to the **EnigTech2** wiki!<br>
+欢迎来到 **玄理2整合包** 官方维基!
 
-欢迎来到EnigTech2整合包官方WIKI!
-
-请善用右侧目录来寻找需要的内容
+For English version: [\[Directory\]]<br>
+中文版本: [\[目录\]]

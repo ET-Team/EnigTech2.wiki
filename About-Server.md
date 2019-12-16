@@ -1,0 +1,3 @@
+- Change **level-type**'s value to **BIOMESOP** in **sever.properties** to generate a world for **Biomes'O plenty**
+- In order to **share advancements and stages**, [click here](https://github.com/ET-Team/EnigTech2/wiki/Common-Commands). 
+- If Stage One isn't automatically given, players may craft with **a piece of dirt** to **unlock Stage One**.

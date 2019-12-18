@@ -23,7 +23,7 @@
  | Symbol | EH | H | M | L | EL |
 
  ### Ore vein map (*Not Translate Complete*)
- | Vein Name | Main Ore | Association | Size | Density | Height | Mark on<br>surface | Dimension | Rarity |
+ | Vein Name | Main Ore | Association | Size | Density | Height | Mark on<br>surface | Dim | Rarity |
  | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
  | Graphite | Coal | Diamond | EH | H | 5-28 | \ | 0 | L |
  | Copper | Copper | Iron | H | M | 45-60 | \ | 0 | M |

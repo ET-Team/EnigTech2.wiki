@@ -4,10 +4,10 @@
 
 ### Share advancements and stages while multiplayer
 - Team leader type ***"/togetherforever invite [Player's name]"*** to invite player to join your team.
-- Invitee type ***"/togetherforever accpect"*** to accpet invite.
+- Invitee type ***"/togetherforever accpect"*** to accpet the invitation.
 
 ### Change modpack mode
-- Type ***"/packmode expert"*** to enter expert mode.
-- Type ***"/packmode normal"*** to back normal mode.
-- - Note：Need to restart the game to activate the change.
-- - Note 2：If you can not change mode, you can change the mode in file ***"config/packmode.cfg"***.
+- Type ***"/packmode expert"*** to enter the expert mode.
+- Type ***"/packmode normal"*** to back to the normal mode.
+- - Note：Restart the game to activate the change.
+- - Note 2：You can change the mode in the file ***"config/packmode.cfg"*** if you can not change the packmode via commanding.
